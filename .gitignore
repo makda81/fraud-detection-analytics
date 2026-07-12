@@ -1,0 +1,8 @@
+"data/" 
+"models/" 
+"*.npy" 
+"*.pkl" 
+"*.joblib" 
+"venv/" 
+"__pycache__/" 
+".ipynb_checkpoints/" 
